@@ -173,9 +173,9 @@ Economic Impact:
 * Projected $1.13 trillion in capital spending on LLMs by 2032
 * AI infrastructure driving cloud revenue growth for hyperscalers like Microsoft, Google, and Amazon
 
-5. # Explain LLM and How It Is Built
+5.  Explain LLM and How It Is Built
 
-### 1. What is an LLM?
+1. What is an LLM?
 
 LLM stands for **Large Language Model**. It is a type of Artificial Intelligence (AI) model trained on a large amount of text data to understand and generate human language.
 
@@ -183,7 +183,7 @@ It can answer questions, write content, summarize documents, translate languages
 
 **Examples:** ChatGPT, Google Gemini, Meta Llama, and Claude.
 
-### 2. How is an LLM Built?
+ 2. How is an LLM Built?
 
 An LLM is built through the following steps:
 
@@ -205,7 +205,7 @@ The trained model is improved using additional training data and human feedback 
 **6. Deployment:**
 Finally, the LLM is deployed in applications such as ChatGPT, where users can interact with it through text or voice.
 
-### 3. Applications of LLM
+3. Applications of LLM
 
 1. Chatbots – Answering user questions.
 2. Content Generation – Writing emails, articles, and reports.
@@ -214,11 +214,12 @@ Finally, the LLM is deployed in applications such as ChatGPT, where users can in
 5. Programming – Generating and explaining code.
 6. Healthcare – Assisting with medical information and documentation.
 
-### 4. Conclusion
+4. Conclusion
 
 LLMs are powerful AI models that understand and generate human language. They are built using large datasets, deep learning, neural networks, and Transformer architecture. They are widely used in modern AI applications to make human-computer interaction easier and more intelligent.
   
 conclusion:
 Generative AI is a transformative technology that enables machines to create realistic and meaningful content. With the rise of transformer-based architectures like GPT, the field has advanced rapidly. Scaling of models has significantly improved performance, though it introduces challenges that must be addressed for sustainable and ethical development.
+
 # Result
 Generative AI is at the forefront of innovation, promising to reshape various industries by leveraging advanced models like transformers while addressing challenges of scaling and ethics.
